@@ -1,0 +1,13 @@
+authors:
+- Ansible
+dependencies: {}
+description: Bulk test collection tnsbabf21.tcbc515ead (based on ansible.utils)
+license:
+- GPL-2.0-or-later
+name: tcbc515ead
+namespace: tnsbabf21
+readme: README.md
+repository: https://github.com/test/tnsbabf21.tcbc515ead
+tags:
+- networking
+version: 6.0.2
